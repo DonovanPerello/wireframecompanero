@@ -1,0 +1,437 @@
+body {
+    background-color: white;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.logo img {
+
+    width: 150px;
+    padding-left: 60px;
+
+}
+
+header {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    background-color: #FE9F4D;
+    
+}
+
+.userMail {
+
+    margin-left: auto;
+    padding-right: 60px;
+
+}
+
+.heroSection {
+    display: flex;
+    background-color: #F9C7C7 ;
+    padding: 60px 40px;
+    justify-content: center;
+       align-items: center;
+    gap: 200px;
+}
+
+.heroImage img{ 
+    width: 300px;
+    
+}
+.heroImage {
+    margin-left: auto;
+     padding-right: 150px;
+}
+
+.heroText {
+      padding-left: 150px;
+}
+
+
+.contenedorPincipal{
+display: grid;
+   
+    grid-template-columns: 300px 1fr;
+    grid-template-rows: 1fr auto; 
+    min-height: 100vh; 
+    border-top: 1px solid #ccc;
+
+}
+
+.contenedorDerecha {
+    grid-column: 2;
+    grid-row: 1;
+     
+    gap: 20px; 
+    padding: 10px;
+}
+
+.barraLateral {
+    grid-column: 1;  
+    padding: 20px;
+    border-right: 1px solid #ccc;
+
+}  
+
+.catSection{
+    display: flex;
+    gap: 100px;
+    
+    border: 2px solid pink;
+        
+
+    padding: 40px;
+    margin: 50px;
+}
+
+.imageCat img{
+
+    width: 220px;
+}
+.contenedorBloque{
+    justify-content: center;
+    width: 100px;
+        padding: 40px;
+        margin: 50px;
+   
+    border: 2px solid pink;
+        border-radius: 40px;
+        display: flex;
+        flex-direction: column;
+}
+
+.info-texto, .icono {
+
+    justify-content: center;
+    display: flex;
+    width: 105px;
+}
+
+
+
+
+
+footer {
+
+    background-color: #FE9F4D ;
+    display: flex;
+    padding: 20px;
+}
+
+.socialIcons{
+
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    gap: 4px;
+}
+
+.socialIcons img{
+
+    width: 40px;
+    align-items: center;
+
+}
+
+.subscriptionForm{
+
+    display: flex;
+    align-items: center;
+    margin: 150px;
+    border: 2px solid #dcd3ce; 
+     border-radius: 80px;  
+
+    padding-top: 50px; 
+    padding-bottom: 50px; 
+    padding-left: 20px;
+    padding-right: 20px;  
+
+    gap:50px;
+    border-color: #FF8F8F;
+    justify-content: center;
+
+}
+
+.subscriptionForm button{
+    background-color: #FFC696;
+    border-color: #FF8F8F;
+
+    border-radius: 10px;
+    padding: 10px 20px;
+    border:3px solid;
+    border-color: #FE9F4D;
+
+}
+
+.subscriptionForm form {
+
+    margin-left: ;
+
+}
+.subscriptionForm h3{
+    font-size: 24px;
+    font-weight: 500;
+}
+.subscriptionForm input[type="email"] {
+background-color: white;
+
+border:3px solid ;
+
+border-color: #FBE0C6;
+border-radius: 10px;
+padding: 10px 20px;
+}
+
+
+
+.alotAnimals{
+display: flex;
+flex-direction: column;
+font-size: 30px;
+font-weight: 300;
+align-items: center;
+}
+
+
+
+
+
+.animal-cards-container {
+
+        align-items: center;
+    justify-content: center;
+    display: flex;
+
+    gap:20px;
+}
+
+.animal-cards-container img {
+
+
+    width: 200px;
+    height: 200px;
+}
+
+.animal-card{
+
+
+border: 2px solid #FF7B7B; 
+text-align: center;
+    
+}
+
+
+
+.tableSection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    flex-direction: column;
+    width: 95%;
+    
+
+}
+
+
+.tableSection table {
+     width: 100%;
+
+    height: 250px;
+    border-collapse: collapse;
+    border: none;
+table-layout: auto; 
+    
+    border-collapse: collapse;
+}
+
+.tableSection h3{
+    font-size: 30px;
+    font-weight: 300;
+}
+
+
+.tableSection td, th{
+border: 2px solid #A9A9A9;
+    padding: 10px 15px;
+   text-align: center;  
+   width: auto;
+}
+
+
+.tableSection thead th{
+
+   background-color: #ffe8d6;
+
+}
+
+.tableSection tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+.tableSection tbody tr:nth-child(even) {
+
+    background-color: #ffe8d6;
+}
+
+
+
+@media (max-width: 900px) {
+
+
+    .heroSection{
+        flex-direction: column-reverse;
+        gap: 20px;
+        text-align: center;
+        padding: 30px 20px;
+
+    }
+
+    .heroImage{
+        justify-content: center;
+        align-items: center;
+        margin-left: 0;
+        padding-right: 0;
+    }
+
+    .heroText{
+
+    padding-left: 0px;
+    }
+
+    .contenedorPincipal {
+        grid-template-columns: 1fr;     
+        grid-template-rows: auto auto auto;  
+        align-items: center;
+        
+       padding: 0;
+        overflow-x: hidden;
+
+    }
+
+    .contenedorBloque {
+        width: 80%;
+        padding: 30px;
+        margin: 20px 0;
+        flex-direction: row;
+
+    }
+
+
+    .barraLateral {
+
+        grid-column: 1;
+        grid-row: 1;
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #ccc;
+        display: flex;
+        flex-direction: row; 
+        flex-wrap: wrap; 
+        justify-content: space-around; 
+        padding: 10px 5px;
+    }
+
+    .contenedorDerecha {
+        grid-column: 1;
+        grid-row: 2;
+        width: 100%;
+        padding: 0px;
+        min-width: 0;
+        max-width: 100%;
+
+        
+    }
+
+   
+    .catSection {
+        flex-direction: column-reverse;
+ 
+        gap: 20px;
+        text-align: center;
+    }
+.imageCat{
+    width: 100%;
+}
+
+
+
+    .imageCat img {
+        width: 100%;
+        max-width: 250px;
+        margin: 0 auto;
+        display: block;
+    }
+
+
+    .animal-cards-container {
+        flex-direction: column;
+        gap: 30px;
+        
+    }
+    .alotAnimals{
+
+        width:100%;
+    }
+
+    .animal-cards-container img {
+        width: 100%;
+        max-width: 200px;
+        height: auto;
+    }
+
+
+
+    .subscriptionForm {
+       
+        text-align: center;
+        flex-direction: column;
+        margin: 30px;
+    }
+
+    .subscriptionForm form {
+       
+        display: flex;
+        flex-direction: ;
+        gap: 10px;
+        text-align: center;
+
+    }
+.tableSection{
+    padding: 10px; 
+    align-items: center;
+
+
+        
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+
+  align-items: center;
+}
+
+.socialIcons{
+margin-left: 65px;
+}
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    
